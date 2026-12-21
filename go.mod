@@ -13,7 +13,7 @@ require (
 	github.com/valyala/quicktemplate v1.8.0
 	github.com/xuri/excelize/v2 v2.11.1
 	golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 	gonum.org/v1/plot v0.17.0
 )
 
