@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/go-analyze/charts v0.6.4
 	github.com/go-echarts/go-echarts/v2 v2.7.3
-	github.com/grokify/mogo v0.75.0
+	github.com/grokify/mogo v0.76.1
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/nao1215/markdown v1.1.3
 	github.com/olekukonko/tablewriter v1.1.5
